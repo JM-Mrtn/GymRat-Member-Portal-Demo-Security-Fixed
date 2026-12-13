@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { background: #101114; color: #f8fafc; }
+* { box-sizing: border-box; }
+::selection { background: rgba(225, 29, 46, .45); color: white; }
+
+@layer components {
+  .page-shell { @apply min-h-screen bg-ink text-slate-100; }
+  .panel { @apply rounded-2xl border border-white/10 bg-panel/90 shadow-xl; }
+  .field { @apply w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-gymred focus:ring-2 focus:ring-gymred/20; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gymred px-5 py-3 text-sm font-bold text-white transition hover:bg-red-600 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[.22em] text-gymyellow; }
+}
